@@ -1,0 +1,11 @@
+# Environnements virtuels locaux (reconstruits sur le cloud via requirements.txt)
+tf_env/
+.venv/
+venv/
+
+# Caches Python / Jupyter / IDE
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.vscode/
+.env

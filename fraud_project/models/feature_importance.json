@@ -1,0 +1,114 @@
+[
+  {
+    "feature": "log_oldbalanceOrg",
+    "auc_drop_mean": 0.1071,
+    "auc_drop_std": 0.003885,
+    "f1_drop_mean": 0.159409,
+    "f1_drop_std": 0.005858
+  },
+  {
+    "feature": "log_newbalanceOrig",
+    "auc_drop_mean": 0.046667,
+    "auc_drop_std": 0.002546,
+    "f1_drop_mean": 0.104349,
+    "f1_drop_std": 0.003795
+  },
+  {
+    "feature": "log_oldbalanceDest",
+    "auc_drop_mean": 0.014256,
+    "auc_drop_std": 0.001037,
+    "f1_drop_mean": 0.072315,
+    "f1_drop_std": 0.003641
+  },
+  {
+    "feature": "log_newbalanceDest",
+    "auc_drop_mean": 0.000872,
+    "auc_drop_std": 0.000153,
+    "f1_drop_mean": 0.04972,
+    "f1_drop_std": 0.003959
+  },
+  {
+    "feature": "type_CASH_OUT",
+    "auc_drop_mean": 0.003441,
+    "auc_drop_std": 0.000431,
+    "f1_drop_mean": 0.040332,
+    "f1_drop_std": 0.002309
+  },
+  {
+    "feature": "errorBalanceOrig",
+    "auc_drop_mean": 0.004312,
+    "auc_drop_std": 0.000368,
+    "f1_drop_mean": 0.032,
+    "f1_drop_std": 0.002441
+  },
+  {
+    "feature": "log_amount",
+    "auc_drop_mean": 0.002881,
+    "auc_drop_std": 0.000184,
+    "f1_drop_mean": 0.023361,
+    "f1_drop_std": 0.001453
+  },
+  {
+    "feature": "type_PAYMENT",
+    "auc_drop_mean": 0.00155,
+    "auc_drop_std": 0.00025,
+    "f1_drop_mean": 0.022594,
+    "f1_drop_std": 0.002438
+  },
+  {
+    "feature": "errorBalanceDest",
+    "auc_drop_mean": 9.3e-05,
+    "auc_drop_std": 7.5e-05,
+    "f1_drop_mean": 0.003317,
+    "f1_drop_std": 0.000845
+  },
+  {
+    "feature": "is_zero_newbalanceDest",
+    "auc_drop_mean": 0.000111,
+    "auc_drop_std": 6.5e-05,
+    "f1_drop_mean": 0.002547,
+    "f1_drop_std": 0.000746
+  },
+  {
+    "feature": "is_zero_oldbalanceOrg",
+    "auc_drop_mean": 0.000127,
+    "auc_drop_std": 4e-05,
+    "f1_drop_mean": 0.0013,
+    "f1_drop_std": 0.000472
+  },
+  {
+    "feature": "type_TRANSFER",
+    "auc_drop_mean": 0.000106,
+    "auc_drop_std": 4.3e-05,
+    "f1_drop_mean": 0.000406,
+    "f1_drop_std": 0.000363
+  },
+  {
+    "feature": "is_zero_newbalanceOrig",
+    "auc_drop_mean": -1.1e-05,
+    "auc_drop_std": 3.3e-05,
+    "f1_drop_mean": 0.000162,
+    "f1_drop_std": 0.000199
+  },
+  {
+    "feature": "type_CASH_IN",
+    "auc_drop_mean": 1.1e-05,
+    "auc_drop_std": 1.5e-05,
+    "f1_drop_mean": 8.1e-05,
+    "f1_drop_std": 0.000162
+  },
+  {
+    "feature": "type_DEBIT",
+    "auc_drop_mean": 3e-06,
+    "auc_drop_std": 1e-06,
+    "f1_drop_mean": 0.0,
+    "f1_drop_std": 0.0
+  },
+  {
+    "feature": "is_zero_oldbalanceDest",
+    "auc_drop_mean": 2.2e-05,
+    "auc_drop_std": 2.7e-05,
+    "f1_drop_mean": -0.000365,
+    "f1_drop_std": 0.000122
+  }
+]
